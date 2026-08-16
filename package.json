@@ -1,0 +1,8 @@
+{
+  "name": "srpg_test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node tests/selfcheck.js"
+  }
+}
